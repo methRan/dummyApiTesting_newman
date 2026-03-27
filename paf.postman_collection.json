@@ -1,0 +1,164 @@
+{
+  "info": {
+    "_postman_id": "107c101f-d99b-4a2b-89b5-0db6dc8b6d8c",
+    "name": "paf",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "15472188"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8087/Groupproject-IT19191720_paf_/ProductService/products",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8084/inventorymanagement/buyer",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "inventorymanagement",
+            "buyer"
+          ]
+        },
+        "description": "dd"
+      },
+      "response": []
+    },
+    {
+      "name": "Get all emp data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://dummy.restapiexample.com/api/v1/employees",
+          "protocol": "https",
+          "host": [
+            "dummy",
+            "restapiexample",
+            "com"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get one emp data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://dummy.restapiexample.com/api/v1/employee/1",
+          "protocol": "https",
+          "host": [
+            "dummy",
+            "restapiexample",
+            "com"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "employee",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create new emp",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"menu\",\r\n    \"salary\": \"56000\",\r\n    \"age\": \"20\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://dummy.restapiexample.com/api/v1/create",
+          "protocol": "https",
+          "host": [
+            "dummy",
+            "restapiexample",
+            "com"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update emp details",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://dummy.restapiexample.com/api/v1/update/21/",
+          "protocol": "https",
+          "host": [
+            "dummy",
+            "restapiexample",
+            "com"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "update",
+            "21",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete emp",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://dummy.restapiexample.com/api/v1/delete/2/",
+          "protocol": "https",
+          "host": [
+            "dummy",
+            "restapiexample",
+            "com"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "delete",
+            "2",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
